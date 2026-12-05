@@ -17,7 +17,7 @@ src/test/java/io/github/sanjeet215/leetcode/<pattern>/<ProblemName>Test.java
 ```
 
 Packages are patterns, not difficulty, because interviews test pattern recognition:
-`hashing`, `linkedlist`, `slidingwindow`, `stack`, `twopointers`, `binarysearch`, `intervals`, `heap`, `monotonicstack`,
+`hashing`, `linkedlist`, `prefixsum`, `slidingwindow`, `stack`, `twopointers`, `binarysearch`, `intervals`, `heap`, `monotonicstack`,
 `graph`, `tree`, `backtracking`, `dp`, `trie`, `unionfind`.
 
 ## Conventions for each new problem
@@ -58,3 +58,5 @@ public class ProblemName {
 | 49 | [Group Anagrams](src/main/java/io/github/sanjeet215/leetcode/hashing/GroupAnagrams.java) | Hashing | Medium |
 | 125 | [Valid Palindrome](src/main/java/io/github/sanjeet215/leetcode/twopointers/ValidPalindrome.java) | Two pointers | Easy |
 | 167 | [Two Sum II - Input Array Is Sorted](src/main/java/io/github/sanjeet215/leetcode/twopointers/TwoSumII.java) | Two pointers | Medium |
+| 238 | [Product of Array Except Self](src/main/java/io/github/sanjeet215/leetcode/prefixsum/ProductOfArrayExceptSelf.java) | Prefix / suffix products | Medium |
+| 724 | [Find Pivot Index](src/main/java/io/github/sanjeet215/leetcode/prefixsum/FindPivotIndex.java) | Prefix sum | Easy |
