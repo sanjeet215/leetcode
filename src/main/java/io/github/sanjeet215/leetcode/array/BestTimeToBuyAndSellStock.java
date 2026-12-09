@@ -16,12 +16,13 @@ package io.github.sanjeet215.leetcode.array;
 public class BestTimeToBuyAndSellStock {
 
     public int maxProfit(int[] prices) {
-        int minPrice = Integer.MAX_VALUE;
-        int maxProfit = 0;
+        int minSoFar = Integer.MAX_VALUE;
+        int maxProfitSoFar = 0;
         for (int price : prices) {
-            minPrice = Math.min(price, minPrice);           // cheapest buy so far
-            maxProfit = Math.max(price-minPrice, maxProfit);          // best if we sell today
+            minSoFar = Math.min(minSoFar, price);
+            maxProfitSoFar = Math.max(maxProfitSoFar, price - minSoFar);
         }
-        return maxProfit;
+
+        return maxProfitSoFar;
     }
 }
